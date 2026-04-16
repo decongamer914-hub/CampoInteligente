@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campo Inteligente | Solinftec</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Campo Inteligente</div>
+        <nav>
+            <a href="#clima">Clima</a>
+            <a href="#precos">Preços</a>
+            <a href="#plantio">Plantio</a>
+            <a href="#conselheiro">Conselheiro IA</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Campo Inteligente</h1>
+            <p>Tecnologia que ajuda o agricultor a tomar decisões mais inteligentes</p>
+            <p><strong>Do micro ao grande produtor</strong></p>
+            <a href="#clima" class="btn">Ver Clima da Minha Região</a>
+             
+            
+        </div>
+    </section>
+
+    <section id="clima" class="section">
+        <h2>☀️ Clima em Tempo Real</h2>
+        <div class="card">
+            <div class="search-box">
+                <input type="text" id="cidade" value="Araçatuba, SP" placeholder="Digite sua cidade">
+                <button onclick="buscarClima()">Buscar Clima</button>
+            </div>
+            <div id="resultado-clima"></div>
+        </div>
+    </section>
+
+    <section id="precos" class="section">
+        <h2>💰 Preços Atualizados - 13/04/2026</h2>
+        <div id="precos-container" class="precos-grid"></div>
+    </section>
+
+    <section id="plantio" class="section">
+        <h2>📅 Calendário de Plantio Brasileiro</h2>
+        <div id="calendario" class="calendario-grid"></div>
+    </section>
+
+    <section id="conselheiro" class="section">
+        <h2>🧠 Conselheiro Agrícola IA</h2>
+        <div class="card">
+            <select id="cultura-select">
+                <option value="soja">Soja</option>
+                <option value="milho">Milho</option>
+                <option value="sorgo">Sorgo</option>
+            </select>
+            <button onclick="darConselho()">Receber Recomendação</button>
+            <div id="conselho-resultado"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Desenvolvido por <strong>Elias Junior</strong> • Candidato a Desenvolvedor Front-End na Solinftec - Araçatuba/SP</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
